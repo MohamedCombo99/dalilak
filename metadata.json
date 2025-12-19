@@ -1,0 +1,7 @@
+{
+  "name": "دليلك - Dalilak Real Estate Map",
+  "description": "An innovative real estate platform featuring an interactive Google Maps interface with color-coded property markers, admin management tools, and WhatsApp integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
