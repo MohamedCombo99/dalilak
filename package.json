@@ -1,16 +1,17 @@
 {
-  "name": "دليلك---dalilak-real-estate-map",
+  "name": "dalilak-real-estate-map",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "start": "npx serve -s dist -l $PORT"
   },
   "dependencies": {
     "react": "^19.2.3",
-    "react-dom": "^19.2.3"
+    "react-dom": "^19.2.3",
+    "serve": "^14.2.0"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
